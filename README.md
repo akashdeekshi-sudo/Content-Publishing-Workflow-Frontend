@@ -2,6 +2,8 @@
 
 A modern, role-based React 19 editorial dashboard for the **Content Publishing Workflow System**, built with **Vite**, **React Router**, **Axios**, and **Lucide React**, integrated with the Spring Boot 3.5.7 / MongoDB Atlas REST API.
 
+- **Live Frontend (Vercel):** https://content-publishing-workflow-fronten.vercel.app
+- **Live Backend API (Render):** https://content-publishing-workflow-api.onrender.com
 - **Frontend Repository:** https://github.com/akashdeekshi-sudo/Content-Publishing-Workflow-Frontend
 - **Backend Repository:** https://github.com/akashdeekshi-sudo/Content-Publishing-Workflow-API
 
