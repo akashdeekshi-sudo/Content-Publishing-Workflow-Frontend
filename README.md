@@ -215,6 +215,6 @@ npm run preview
 ```
 
 ### Deployment Notes
-- Deploy the `dist/` folder to Vercel, Netlify, Cloudflare Pages, or an Nginx static host.
-- Configure SPA fallback routing so all client routes (`/login`, `/author/*`, `/editor/*`) serve `index.html`.
-- If hosting the frontend and Spring Boot API on separate origins in production, enable CORS on the backend for your frontend origin and set `VITE_API_BASE_URL` to the deployed API URL before running `npm run build` (or configure your reverse proxy to forward `/api/*` to the Spring Boot service).
+- `vercel.json` is included for Vercel deployments: it rewrites `/api/*` requests to `https://content-publishing-workflow-api.onrender.com/api/*` (avoiding browser CORS blocks) and falls back all client routes to `/index.html` for React Router.
+- When deploying on Vercel with `vercel.json`, leave `VITE_API_BASE_URL` **empty/unset** in Vercel Environment Variables so requests route through `/api/*`.
+- If hosting elsewhere on a separate origin with backend CORS enabled, set `VITE_API_BASE_URL` to your deployed API URL before running `npm run build`.
